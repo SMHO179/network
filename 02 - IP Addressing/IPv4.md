@@ -2,6 +2,7 @@
 title: IPv4
 tags: [network, ip]
 ---
+<div dir="rtl">
 
 # IPv4
 
@@ -28,3 +29,4 @@ IP آدرس منطقی دستگاه در شبکه است؛ با [MAC Address](MA
 
 ## تمرین
 با دستور `ipconfig` در ویندوز، IPv4 و Subnet Mask کارت شبکه‌ات را پیدا کن.
+</div>

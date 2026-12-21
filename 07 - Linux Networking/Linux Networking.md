@@ -2,6 +2,7 @@
 title: Linux Networking
 tags: [linux, network, commands]
 ---
+<div dir="rtl">
 
 # شبکه در لینوکس
 
@@ -19,3 +20,4 @@ tags: [linux, network, commands]
 
 ## نکته
 برای بعضی دستورها ممکن است نصب بسته لازم باشد. خروجی دستورها را قبل از نتیجه‌گیری بررسی کن؛ شکست ping همیشه به معنی قطع بودن سرویس نیست.
+</div>

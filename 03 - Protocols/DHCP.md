@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # DHCP
 
 **Dynamic Host Configuration Protocol** تنظیمات شبکه را به‌صورت خودکار به کلاینت می‌دهد؛ مانند IP، Subnet Mask، Default Gateway و DNS Server.
@@ -9,3 +11,4 @@
 4. **Acknowledge:** سرور تخصیص را تأیید می‌کند.
 
 DHCP معمولاً از UDP پورت 67 برای سرور و 68 برای کلاینت استفاده می‌کند.
+</div>

@@ -2,6 +2,7 @@
 title: Network Tools
 tags: [network, tools, troubleshooting]
 ---
+<div dir="rtl">
 
 # ابزارهای شبکه
 
@@ -29,3 +30,4 @@ tags: [network, tools, troubleshooting]
 6. در پایان سرویس و پورت مقصد را بررسی کن.
 
 فقط شبکه‌ها و دستگاه‌هایی را بررسی کن که مالک آن‌ها هستی یا اجازه آزمایششان را داری.
+</div>

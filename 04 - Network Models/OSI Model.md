@@ -2,6 +2,7 @@
 title: OSI Model
 tags: [network, models]
 ---
+<div dir="rtl">
 
 # مدل OSI
 
@@ -20,3 +21,4 @@ tags: [network, models]
 | 1 | Physical | کابل، سیگنال و کانکتور |
 
 مدل OSI یک مدل مرجع آموزشی است؛ همه پروتکل‌های واقعی دقیقاً به یک لایه محدود نمی‌شوند.
+</div>

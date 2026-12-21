@@ -2,6 +2,7 @@
 title: Network Learning Hub
 tags: [network, dashboard]
 ---
+<div dir="rtl">
 
 # مبانی شبکه
 
@@ -27,3 +28,4 @@ tags: [network, dashboard]
 - [Linux Networking](07%20-%20Linux%20Networking/Linux%20Networking.md) — دستورات شبکه در لینوکس
 
 
+</div>

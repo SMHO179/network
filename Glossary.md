@@ -2,6 +2,7 @@
 title: Glossary
 tags: [network, glossary]
 ---
+<div dir="rtl">
 
 # واژه‌نامه شبکه
 
@@ -31,3 +32,4 @@ tags: [network, glossary]
 - [UDP](03%20-%20Protocols/UDP.md)
 - [DNS](03%20-%20Protocols/DNS.md)
 - [OSI Model](04%20-%20Network%20Models/OSI%20Model.md)
+</div>

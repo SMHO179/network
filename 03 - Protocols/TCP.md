@@ -2,6 +2,7 @@
 title: TCP
 tags: [network, protocol, transport]
 ---
+<div dir="rtl">
 
 # TCP
 
@@ -23,3 +24,4 @@ tags: [network, protocol, transport]
 
 ## کاربردها
 وب (HTTP/HTTPS)، SSH و انتقال فایل می‌توانند از TCP استفاده کنند.
+</div>

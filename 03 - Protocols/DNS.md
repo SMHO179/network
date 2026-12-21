@@ -2,6 +2,7 @@
 title: DNS
 tags: [network, protocol]
 ---
+<div dir="rtl">
 
 # DNS
 
@@ -26,3 +27,4 @@ tags: [network, protocol]
 
 ## تمرین
 `nslookup example.com` را اجرا کن و آدرس‌های برگشتی را بررسی کن.
+</div>

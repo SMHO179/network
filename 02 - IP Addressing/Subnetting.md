@@ -2,6 +2,7 @@
 title: Subnetting
 tags: [network, ip, subnetting]
 ---
+<div dir="rtl">
 
 # Subnetting
 
@@ -18,3 +19,4 @@ Subnetting یعنی تقسیم یک شبکه IP به چند زیرشبکه کو�
 
 ## تمرین
 توضیح بده چرا تقسیم یک شبکه بزرگ به چند زیرشبکه می‌تواند امنیت و مدیریت را بهتر کند.
+</div>

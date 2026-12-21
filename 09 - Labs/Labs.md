@@ -2,6 +2,7 @@
 title: Network Labs
 tags: [network, lab, practice]
 ---
+<div dir="rtl">
 
 # آزمایشگاه‌های شبکه
 
@@ -37,3 +38,4 @@ tags: [network, lab, practice]
 
 ## Lab 5 — مدل OSI
 برای باز کردن یک وب‌سایت، نمونه‌ای از نقش لایه‌های OSI را از لایه فیزیکی تا کاربردی توضیح بده.
+</div>

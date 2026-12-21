@@ -2,6 +2,7 @@
 title: Network
 tags: [network, fundamentals]
 ---
+<div dir="rtl">
 
 # شبکه (Network)
 
@@ -24,3 +25,4 @@ tags: [network, fundamentals]
 
 ## تصویر ساده شبکه محلی
 ![network-lan.svg](../Assets/Images/network-lan.svg)
+</div>
